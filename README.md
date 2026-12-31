@@ -84,7 +84,7 @@ The project applies a range of SQL techniques, including:
 
 ## 6. Business Analysis
 
-The project consists of nine SQL scripts covering different areas of retail sales analysis.
+The project consists of eight SQL scripts covering different areas of retail sales analysis.
 
 The analysis explores:
 
