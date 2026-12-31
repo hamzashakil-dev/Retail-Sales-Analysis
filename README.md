@@ -1,99 +1,162 @@
 # Retail Sales Analysis | SQL Project
 
-An end-to-end retail sales analysis project using MySQL and a star schema to uncover customer behavior, product performance, sales trends, and business insights through advanced SQL queries.
+An end-to-end retail sales analysis project using MySQL and advanced SQL techniques to investigate customer behavior, product performance, store profitability, discount effectiveness, and sales trends.
 
-## Project Overview
+## 1. Project Overview
 
-This project analyzes retail sales data to identify revenue patterns, evaluate customer value, measure product performance, and generate actionable business insights.
+The objective of this project is to analyze retail sales data and transform raw sales records into meaningful business insights.
 
-The database follows a star schema design, with one fact table connected to four dimension tables.
+The project uses a **star schema data model** and a collection of SQL scripts to examine different aspects of retail business performance.
 
-## Dataset Overview
+The analysis focuses on answering important business questions, identifying performance patterns, evaluating profitability, and developing data-driven business recommendations.
 
-| Table | Records |
-|---|---:|
-| Fact Sales | 43,900 |
-| Customers | 2,000 |
-| Products | 400 |
-| Stores | 20 |
+## 2. Business Objectives
 
-The dataset covers sales activity across 2024 and 2025.
+- Analyze overall revenue, costs, and profitability.
+- Identify high-value customers and understand revenue concentration.
+- Evaluate product and category performance.
+- Compare sales performance across store locations.
+- Investigate the relationship between discounts and profitability.
+- Analyze monthly and yearly revenue trends.
+- Identify business opportunities through advanced analytical techniques.
+- Develop actionable recommendations based on the findings.
 
-## Tools & Technologies
+## 3. Dataset Overview
 
-- MySQL
-- SQL
-- MySQL Workbench
-- GitHub
+The database contains one fact table and four dimension tables.
 
-## SQL Concepts Used
+| Table | Records | Description |
+|---|---:|---|
+| `fact_sales` | 43,900 | Retail sales records |
+| `dim_customer` | 2,000 | Customer information |
+| `dim_product` | 400 | Product information |
+| `dim_store` | 20 | Store information |
+| `dim_date` | 2024–2025 | Date dimension |
 
-- Database and table analysis
-- INNER JOIN and LEFT JOIN
+**Dataset period:** January 2024 – December 2025.
+
+### Data Model
+
+The project follows a star schema structure.
+
+- **Fact table:** `fact_sales`
+- **Dimension tables:**
+  - `dim_customer`
+  - `dim_product`
+  - `dim_store`
+  - `dim_date`
+
+The fact table connects to the dimension tables through their respective keys, enabling analysis across customers, products, stores, and dates.
+
+## 4. Tools and Technologies
+
+- **MySQL:** Database management and SQL analysis.
+- **MySQL Workbench:** Query execution and database exploration.
+- **SQL:** Data analysis, transformation, aggregation, and business intelligence.
+- **GitHub:** Project documentation and version control.
+
+## 5. SQL Concepts and Techniques
+
+The project applies a range of SQL techniques, including:
+
+- SELECT, WHERE, ORDER BY
 - Aggregate functions
 - GROUP BY and HAVING
+- INNER JOIN and LEFT JOIN
+- Multiple-table joins
 - Subqueries
 - Common Table Expressions (CTEs)
 - CASE statements
+- Conditional aggregation
 - Window functions
 - Ranking functions
-- NTILE()
-- LAG()
+- `ROW_NUMBER()`
+- `RANK()`
+- `DENSE_RANK()`
+- `NTILE()`
+- `LAG()`
+- Running totals
+- Rolling averages
 - Month-over-Month (MoM) analysis
 - Year-over-Year (YoY) analysis
-- Rolling averages
+- Percentage calculations
 - Business performance scoring
 
-## Business Analysis
+## 6. Business Analysis
 
-The project contains nine SQL scripts covering different areas of retail business analysis.
+The project consists of nine SQL scripts covering different areas of retail sales analysis.
 
-Key analytical areas include:
+The analysis explores:
 
-- Overall sales and revenue analysis
-- Customer purchasing behavior
-- Customer revenue contribution
-- Customer segmentation
-- Product performance
-- Store performance
-- Category analysis
-- Discount effectiveness
-- Monthly and yearly sales trends
-- Advanced business performance analysis
+- Overall sales and revenue performance.
+- Customer purchasing behavior.
+- Customer revenue contribution.
+- Customer segmentation.
+- Product performance and profitability.
+- Store-level performance.
+- Product category analysis.
+- Discount effectiveness.
+- Monthly and yearly revenue trends.
+- Advanced business performance evaluation.
 
-## Advanced Business Analysis
+## 7. Advanced Business Analysis
 
-The advanced analysis includes:
+The final analysis script contains ten advanced business queries.
 
-1. Customer Revenue Concentration
-2. Customer Quintile Analysis
-3. Customer Value Segmentation
-4. Month-over-Month Revenue Growth
-5. Year-over-Year Revenue Growth
-6. Three-Month Rolling Revenue Average
-7. Product Performance Classification
-8. Discount Effectiveness Analysis
-9. Revenue and Profitability Trends
-10. Strategic Business Performance Scorecard
+| Query | Analysis | Business Purpose |
+|---|---|---|
+| 01 | Customer Revenue Concentration | Identify how revenue is distributed among customers. |
+| 02 | Pareto Customer Analysis | Examine customer revenue contribution through quintile segmentation. |
+| 03 | Customer Value Segmentation | Classify customers according to revenue contribution. |
+| 04 | Month-over-Month Revenue Growth | Measure monthly revenue changes. |
+| 05 | Year-over-Year Revenue Growth | Compare revenue against the same month in the previous year. |
+| 06 | Three-Month Rolling Revenue Average | Smooth monthly revenue fluctuations. |
+| 07 | Product Performance Classification | Categorize products according to performance. |
+| 08 | Discount Effectiveness Analysis | Evaluate revenue and profitability across discount groups. |
+| 09 | Revenue and Profitability Trends | Examine changes in revenue and profitability. |
+| 10 | Strategic Business Performance Scorecard | Compare store performance using weighted business metrics. |
 
-## Key Findings
+## 8. Key Findings
+
+The analysis revealed several important business patterns:
 
 - The top 20% of customers contribute approximately 65.18% of total revenue.
-- Customer revenue contribution is highly concentrated among a smaller group of customers.
+- Customer revenue contribution is concentrated among a relatively small group of customers.
 - Product performance varies significantly across the product portfolio.
 - Higher discount groups show lower observed profit margins.
 - Monthly and yearly revenue analysis reveals changing sales patterns.
 - Store performance scoring helps compare locations using revenue, gross profit, and profit margin.
 
-## Business Recommendations
+## 9. Business Recommendations
 
+Based on the analytical findings, the following recommendations can be considered:
+
+### Customer Management
 - Prioritize customer retention strategies for high-value customers.
-- Investigate underperforming products and evaluate their profitability.
-- Review discount strategies to balance sales growth and profitability.
-- Monitor monthly and yearly revenue trends.
-- Use store performance metrics to identify opportunities for operational improvement.
+- Develop targeted campaigns to increase customer engagement.
+- Investigate opportunities to improve revenue contribution from lower-value customer segments.
 
-## Project Structure
+### Product Management
+- Monitor underperforming products and investigate their profitability.
+- Identify high-performing products for inventory and marketing prioritization.
+- Evaluate product-level revenue and profit contribution before making assortment decisions.
+
+### Discount Strategy
+- Review discount strategies to balance revenue growth and profitability.
+- Investigate whether higher discounts generate sufficient additional sales to justify reduced margins.
+- Monitor profitability across different discount levels.
+
+### Store Performance
+- Investigate the operational factors behind differences in store performance.
+- Identify practices used by high-performing locations.
+- Use revenue, gross profit, and profit margin together when evaluating stores.
+
+### Revenue Monitoring
+- Monitor monthly and yearly revenue trends.
+- Investigate unusual revenue fluctuations.
+- Use rolling averages to understand underlying performance trends.
+
+## 10. Project Structure
 
 ```text
 retail-sales-analysis/
@@ -105,6 +168,6 @@ retail-sales-analysis/
 │   └── Dataset CSV files
 │
 ├── Screenshots/
-│   └── SQL query results
+│   └── Selected query results
 │
 └── README.md
