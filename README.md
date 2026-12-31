@@ -167,7 +167,7 @@ retail-sales-analysis/
 ├── Dataset/
 │   └── Dataset CSV files
 │
-├── Screenshots/
+├── Images/
 │   └── Selected query results
 │
 └── README.md
